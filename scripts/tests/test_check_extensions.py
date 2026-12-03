@@ -12,6 +12,7 @@ REAL_ROOT = Path(__file__).resolve().parents[2]
 SEED = [
     "catalog.schema-1.0.0.json", "catalog.yaml",
     "pqc/_index.md", "pqc/pqc-extension.yaml",
+    "etsi-tsp/_index.md", "etsi-tsp/etsi-tsp-extension.yaml",
     "pkimm-model/extension.schema-1.0.0.json",
     "pkimm-model/2.0.0/pkimm-model-2.0.0.yaml",
     "pkimm-model/2.0.0/pkimm-references.yaml",
