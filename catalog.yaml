@@ -8,3 +8,11 @@ extensions:
     documentation: https://pkic.org/wg/pkimm/extensions/pqc/
     definition: pqc/pqc-extension.yaml
     summary: Adds Post-Quantum Cryptography readiness criteria and weight overlays to evaluate strategic, policy, compliance, and operational preparedness for a quantum-safe PKI transition.
+  - id: etsi-tsp
+    name: (Q)TSP Profile Extension
+    version: 0.1.0
+    status: under-development
+    compatibility: ["2.0.0"]
+    documentation: https://pkic.org/wg/pkimm/extensions/etsi-tsp/
+    definition: etsi-tsp/etsi-tsp-extension.yaml
+    summary: Adds maturity criteria and weight overlays for trust service providers audited under ETSI EN 319 401 / EN 319 411, in the areas a passed audit does not grade - cryptographic visibility and agility, lifecycle automation, and participant awareness.
